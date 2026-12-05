@@ -82,7 +82,7 @@ button.danger{background:#b93850;width:auto;padding:8px 13px}
 
 <script>
 const SUPABASE_URL = "https://wdwqkguuzjeyhmhbamep.supabase.co";
-const SUPABASE_KEY = "PASTE_YOUR_PUBLIC_PUBLISHABLE_OR_ANON_KEY_HERE";
+const SUPABASE_KEY = "sb_publishable_gFcbxls_FSblhqXAlDG9qw_mHMgFTb0";
 
 const client = window.supabase.createClient(
   SUPABASE_URL,
